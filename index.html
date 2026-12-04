@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Special Message</title>
+</head>
+<body style="text-align:center;font-family:Arial;margin-top:50px;">
+
+<div id="login">
+<h2>ادخل كلمة المرور</h2>
+<input type="password" id="pass">
+<button onclick="checkPass()">دخول</button>
+</div>
+
+<div id="content" style="display:none">
+
+<h1>رسالة خاصة</h1>
+
+<p>
+اكتب رسالتك هنا
+</p>
+
+<video width="700" controls>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<script>
+function checkPass(){
+if(document.getElementById('pass').value=='123456'){
+document.getElementById('login').style.display='none';
+document.getElementById('content').style.display='block';
+}else{
+alert('كلمة مرور خاطئة');
+}
+}
+</script>
+
+</body>
+</html>
